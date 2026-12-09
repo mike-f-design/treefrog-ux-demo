@@ -82,8 +82,8 @@ small.light-grey{color:#646f7d !important}   /* stats sources: was #A5ADB7, 2.01
    On white #CC8502 (3.03:1, large text); on #F1F1F1 #BF7D02 (3:1). Menu on black keeps the original amber. */
 .work-credit .tags .identity,.work-credit .tags .identity span,.tags.case-study .identity,.tags.case-study .identity span,
 .start-a-project.identity:not(.process-toggle),.process-toggle.identity .label{color:#cc8502 !important}
-.home-service-accordion .pull-out.identity,.top-stat.identity,#nf-label-field-9-0{color:#bf7d02 !important}
-.accordion:not(.home-service-accordion) .pull-out.identity{color:#cc8502 !important}   /* Branding page headings on white */
+#nf-label-field-9-0{color:#bf7d02 !important}
+/* Decision (Mike, 9 Dec 2026): large Logo & Branding headings and statistic numbers keep brand amber #FF9D00 (theme default) - documented exception, 1.85-2.08:1 */
 /* Branding page testimonial band: amber stays as the fill, text dark (10:1) – white on amber was 2.08:1 */
 .testimonials.identity-background,.testimonials.identity-background *,.testimonials.bg-identity,.testimonials.bg-identity *{color:#1a1a1a !important}
 .testimonials.identity-background .bar,.testimonials.bg-identity .bar{background-color:#1a1a1a !important}
