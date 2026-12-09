@@ -89,3 +89,7 @@ small.light-grey{color:#646f7d !important}   /* stats sources: was #A5ADB7, 2.01
 .testimonials.identity-background .bar,.testimonials.bg-identity .bar{background-color:#1a1a1a !important}
 /* Ambra oro: leftover amber text on white (Our Process steps, Branding page step titles). Amber stays for fills, borders, graphics and on black */
 .process-step .identity,.page-content-text p.identity.medium-weight,p.identity.medium-weight.mt-5{color:#cc8502 !important}
+
+/* #5 Form: no asterisks on required fields; "(optional)" smaller and quieter. Required state stays in the code (required + aria-required) */
+.nf-form-content .ninja-forms-req-symbol,.nf-form-fields-required{display:none !important}
+.nf-form-content .ux-optional{font-family:TTForsRegular,sans-serif !important;font-weight:400 !important;font-size:.8em !important;color:#646f7d !important;margin-left:.25em}   /* 4.52:1 on #F1F1F1 */

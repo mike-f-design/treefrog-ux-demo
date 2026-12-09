@@ -14,6 +14,19 @@
       var el = document.getElementById(id);
       if (el) { el.setAttribute('autocomplete', map[id][0]); el.setAttribute('type', map[id][1]); done++; }
     });
+    // Required fields carry no asterisk; optional ones say "(optional)" in a smaller, quieter style
+    document.querySelectorAll('.nf-form-content label, .nf-form-content legend, .nf-form-content .nf-field-label span').forEach(function (l) {
+      if (l.querySelector('.ux-optional')) return;
+      l.childNodes.forEach(function (n) {
+        if (n.nodeType === 3 && n.textContent.indexOf('(optional)') > -1) {
+          var parts = n.textContent.split('(optional)'), s = document.createElement('span');
+          s.className = 'ux-optional'; s.textContent = '(optional)';
+          n.textContent = parts[0];
+          n.parentNode.insertBefore(s, n.nextSibling);
+          if (parts[1].trim()) n.parentNode.insertBefore(document.createTextNode(parts[1]), s.nextSibling);
+        }
+      });
+    });
     return done === 4;
   }
   if (document.querySelector('.nf-form-cont')) {
