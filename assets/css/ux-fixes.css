@@ -96,3 +96,7 @@ small.light-grey{color:#646f7d !important}   /* stats sources: was #A5ADB7, 2.01
 
 /* Logo & Branding on black (case-study sections): original brand amber, 9.5:1 on black */
 .black-background .work-credit .tags .identity,.black-background .work-credit .tags .identity span,.black-background .tags.case-study .identity,.black-background .tags.case-study .identity span,.black-background a.identity,.black-background span.identity{color:#ff9d00 !important}
+
+/* #6 UX & UI page statistics: source lines are links (underlined, same grey #646F7D, 4.52:1 on #F1F1F1) */
+small.light-grey a.ux-source{color:inherit !important;text-decoration:underline !important;text-underline-offset:2px}
+small.light-grey a.ux-source:hover,small.light-grey a.ux-source:focus-visible{color:#000 !important}
