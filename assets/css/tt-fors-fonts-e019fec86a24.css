@@ -1,0 +1,44 @@
+/**
+ * @license
+ * MyFonts Webfont Build ID 3867246, 2020-12-16T11:57:38-0500
+ * 
+ * The fonts listed in this notice are subject to the End User License
+ * Agreement(s) entered into by the website owner. All other parties are 
+ * explicitly restricted from using the Licensed Webfonts(s).
+ * 
+ * You may obtain a valid license at the URLs below.
+ * 
+ * Webfont: TT Fors Regular by TypeType
+ * URL: https://www.myfonts.com/collections/typetype-foundry
+
+ * Webfont: TT Fors Medium by TypeType
+ * URL: https://www.myfonts.com/collections/typetype-foundry
+
+* Webfont: TT Fors Demi Bold by TypeType
+* URL: https://www.myfonts.com/collections/typetype-foundry
+ 
+ * © 2025 MyFonts Inc. */
+
+
+  
+@font-face {
+  font-family: "TTForsMedium";
+  src: url('/treefrog-ux-demo/assets/fonts/tt-fors-medium-e4766b93cbbc.woff2') format('woff2'), url('/treefrog-ux-demo/assets/fonts/tt-fors-medium-285d85815c1e.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TTForsRegular";
+  src: url('/treefrog-ux-demo/assets/fonts/tt-fors-regular-2a8eae7aa5c1.woff2') format('woff2'), url('/treefrog-ux-demo/assets/fonts/tt-fors-regular-86c5c58a9c26.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TTForsDemiBold";
+  src: url('/treefrog-ux-demo/assets/fonts/tt-fors-demibold-b2b7d3ce9b04.woff2') format('woff2'), url('/treefrog-ux-demo/assets/fonts/tt-fors-demibold-4e8d745328fd.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

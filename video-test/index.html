@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Video frame test – Treefrog</title>
+<link rel="stylesheet" href="/treefrog-ux-demo/assets/css/tt-fors-fonts-e019fec86a24.css">
+<style>
+  body{margin:0;font-family:TTForsMedium,system-ui,sans-serif;background:#fff;color:#111}
+  header{padding:2.5rem 6vw 1rem;max-width:1100px}
+  h1{font-size:2rem;margin:0 0 .5rem}
+  p{line-height:1.5;margin:.25rem 0}
+  .note{color:#5b6065;font-size:.95rem}
+  section{padding:1.5rem 6vw 3rem}
+  h2{font-size:1.25rem;margin:0 0 .75rem}
+  .stage{border-radius:30px;padding:3rem 0;display:flex;justify-content:center;align-items:center;min-height:30rem}
+  .grey{background:#f1f1f1}.white{background:#fff;border:1px solid #e5e5e5}.dark{background:#003d4c}
+  /* A – current approach: video with baked frame, shadow and grey background */
+  .current{position:relative;width:73%;aspect-ratio:1920/1185}
+  .current iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+  /* B – new approach: frame, radius and shadow are CSS; the video only fills the screen */
+  .device{position:relative;width:73%;aspect-ratio:1680/1007.25;border:8px solid #fff;border-radius:18px;
+          box-shadow:0 18px 40px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.08);background:#0b2a35;
+          overflow:hidden;isolation:isolate;transform:translateZ(0)}
+  .device iframe{position:absolute;border:0;pointer-events:none;
+          width:114.29%;height:117.65%;left:-8%;top:-9.41%}
+  @media (max-width:767px){.current,.device{width:88%}.stage{min-height:16rem;padding:2rem 0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Video frame test</h1>
+  <p>Same Pebble video (Vimeo 1229540317) shown two ways.</p>
+  <p class="note">A: the video includes its own white frame, shadow and grey background – the edge shows when its grey (#F2F2F2–#F3F3F3, measured) doesn't match the page grey (#F1F1F1).</p>
+  <p class="note">B: the frame, rounded corners and shadow are drawn in CSS; the video is cropped to the screen only. Here the crop is done in CSS on the existing video. Final version: export the screen only (no frame, shadow or background) and the crop values become 0.</p>
+</header>
+
+<section>
+  <h2>A · Current (on grey #F1F1F1)</h2>
+  <div class="stage grey">
+    <div class="current"><iframe src="https://player.vimeo.com/video/1229540317?background=1&autoplay=1&muted=1&loop=1&dnt=1" allow="autoplay; picture-in-picture" title="Pebble website – current"></iframe></div>
+  </div>
+</section>
+
+<section>
+  <h2>B · CSS frame (on grey #F1F1F1)</h2>
+  <div class="stage grey">
+    <div class="device"><iframe src="https://player.vimeo.com/video/1229540317?background=1&autoplay=1&muted=1&loop=1&dnt=1" allow="autoplay; picture-in-picture" title="Pebble website – CSS frame"></iframe></div>
+  </div>
+</section>
+
+<section>
+  <h2>B · Same CSS frame on white and on dark – no background matching needed</h2>
+  <div class="stage white" style="margin-bottom:1.5rem">
+    <div class="device"><iframe src="https://player.vimeo.com/video/1229540317?background=1&autoplay=1&muted=1&loop=1&dnt=1" allow="autoplay; picture-in-picture" title="Pebble website – on white"></iframe></div>
+  </div>
+  <div class="stage dark">
+    <div class="device"><iframe src="https://player.vimeo.com/video/1229540317?background=1&autoplay=1&muted=1&loop=1&dnt=1" allow="autoplay; picture-in-picture" title="Pebble website – on dark"></iframe></div>
+  </div>
+</section>
+</body>
+</html>

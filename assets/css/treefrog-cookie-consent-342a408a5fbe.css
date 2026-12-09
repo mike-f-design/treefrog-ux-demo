@@ -1,0 +1,25 @@
+#tf-cookie[hidden],#tf-cookie [hidden]{display:none!important}
+#tf-cookie{box-sizing:border-box;position:fixed;bottom:8px;left:8px;width:680px;max-width:calc(100% - 16px);max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);overflow:auto;z-index:999999;background:#fff;color:#202632;border:1px solid #ccc;box-shadow:0 4px 24px #0002;padding:25px 26px;font-family:inherit;font-size:14px;line-height:1.55;text-align:left}
+#tf-cookie *{box-sizing:border-box}
+#tf-cookie h2{font:inherit;font-size:24px;font-weight:800;line-height:1.25;margin:0 0 14px;color:inherit;letter-spacing:normal;text-transform:none}
+#tf-cookie h3{font:inherit;font-size:16px;font-weight:700;margin:16px 0 6px;color:inherit}
+#tf-cookie p{font:inherit;margin:0 0 12px;color:inherit}
+#tf-cookie a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+#tf-cookie .tf-cookie-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+#tf-cookie button{appearance:none;border:0;border-radius:0;background:#ff5b00;color:#202632;font-family:inherit;font-size:13px;font-weight:700;line-height:1.3;min-height:46px;padding:10px 8px;cursor:pointer;transform:none;transition:background-color .15s;box-shadow:none;text-transform:none;letter-spacing:normal;margin:0}
+#tf-cookie button:hover{background:#e95000;transform:none}
+#tf-cookie button:focus-visible,#tf-cookie a:focus-visible,#tf-cookie input:focus-visible{outline:2px solid #202632;outline-offset:3px}
+#tf-cookie .tf-cookie-save{width:100%;margin:8px 0}
+#tf-cookie .tf-cookie-check{display:flex;align-items:center;gap:12px;font-weight:700;margin:22px 0 10px}
+#tf-cookie input[type=checkbox]{appearance:auto;width:22px;height:22px;accent-color:#202632;margin:0 0 0 4px}
+#tf-cookie .tf-cookie-close{background:none;color:inherit;text-decoration:underline;padding:0;min-height:0;margin:20px 0 14px;font-size:14px}
+@media(max-width:575px){#tf-cookie{padding:20px}#tf-cookie .tf-cookie-actions{grid-template-columns:1fr;gap:8px}#tf-cookie h2{font-size:22px}}
+
+iframe[data-tf-vimeo][hidden] { display: none !important; }
+
+iframe[data-tf-vimeo] {
+  overflow: hidden;
+  pointer-events: none !important;
+}
+
+iframe[data-tf-vimeo-pending] { visibility: hidden; }
