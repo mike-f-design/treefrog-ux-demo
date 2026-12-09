@@ -14,8 +14,8 @@
 
 /* #11 Contact form button: the visible pill is the wrapper .nf-field-element, not the input.
    Brand orange fill, black text (6.75:1); hover black with white text. */
-#nf-field-14-wrap .nf-field-element{background:#ff5b00 !important;border-color:#ff5b00 !important;color:#000 !important}
-#nf-field-14-wrap #nf-field-14{color:#000 !important;font-family:TTForsDemiBold,sans-serif !important;font-size:1.05rem !important}
+#nf-field-14-wrap .nf-field-element{background:#ff5b00 !important;border-color:#ff5b00 !important;color:#fff !important}
+#nf-field-14-wrap #nf-field-14{color:#fff !important;font-family:TTForsDemiBold,sans-serif !important;font-size:1.2rem !important}   /* white on #FF5B00 = 3.11:1, passes as large bold text (19.2px DemiBold) */
 #nf-field-14-wrap .nf-field-element:hover,#nf-field-14-wrap .nf-field-element:focus-within{background:#000 !important;border-color:#000 !important;color:#fff !important}
 #nf-field-14-wrap .nf-field-element:hover #nf-field-14,#nf-field-14-wrap .nf-field-element:focus-within #nf-field-14{color:#fff !important}
 
@@ -93,3 +93,6 @@ small.light-grey{color:#646f7d !important}   /* stats sources: was #A5ADB7, 2.01
 /* #5 Form: no asterisks on required fields; "(optional)" smaller and quieter. Required state stays in the code (required + aria-required) */
 .nf-form-content .ninja-forms-req-symbol,.nf-form-fields-required{display:none !important}
 .nf-form-content .ux-optional{font-family:TTForsRegular,sans-serif !important;font-weight:400 !important;font-size:.8em !important;color:#646f7d !important;margin-left:.25em}   /* 4.52:1 on #F1F1F1 */
+
+/* Logo & Branding on black (case-study sections): original brand amber, 9.5:1 on black */
+.black-background .work-credit .tags .identity,.black-background .work-credit .tags .identity span,.black-background .tags.case-study .identity,.black-background .tags.case-study .identity span,.black-background a.identity,.black-background span.identity{color:#ff9d00 !important}
